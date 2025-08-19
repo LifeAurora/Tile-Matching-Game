@@ -1,0 +1,39 @@
+{
+  "name": "tile-matching-game",
+  "version": "1.0.0",
+  "description": "A complete tile matching game (连连看) built with HTML5, CSS3, and JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx live-server --port=8080 --open=index.html",
+    "build": "echo 'No build process needed for this static HTML game'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "game",
+    "tile-matching",
+    "连连看",
+    "html5",
+    "css3",
+    "javascript",
+    "puzzle",
+    "web-game"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/tile-matching-game.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/tile-matching-game/issues"
+  },
+  "homepage": "https://github.com/yourusername/tile-matching-game#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
