@@ -1,6 +1,7 @@
 # Tile Matching Game (连连看游戏)
 
 一个功能完整的连连看游戏，使用HTML5、CSS3和JavaScript开发。
+点击试玩：https://LifeAurora.github.io/Tile-Matching-Game/
 
 ## 🎮 游戏特性
 
